@@ -4,6 +4,12 @@ Bulk repository management tool. Browse all your GitHub repos with metadata, ins
 
 ## Usage
 
+### Hosted
+
+Visit https://sehlceris.github.io/github-mass-delete
+
+### Local Serving
+
 Requires a local HTTP server since the app uses ES modules. Install and run with [serve](https://www.npmjs.com/package/serve):
 
 ```
