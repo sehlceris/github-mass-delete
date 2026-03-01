@@ -6,7 +6,7 @@ export function renderTokenForm(container, onSubmit) {
 
   if (hasToken) {
     container.innerHTML = `
-      <div class="auth-form" style="display:flex;align-items:center;justify-content:space-between;">
+      <div class="auth-form" style="display:flex;align-items:center;justify-content:space-between;margin-bottom:2rem;">
         <span class="muted" style="font-size:0.85rem;">Authenticated with token ending in ...${state.token.slice(-4)}</span>
         <button class="btn-link" id="logout-btn">Logout</button>
       </div>

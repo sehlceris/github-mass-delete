@@ -39,22 +39,31 @@ export function renderRepoList(container) {
 
   const table = document.createElement('table');
   table.className = 'repo-table';
-  table.innerHTML = `
-    <thead>
-      <tr>
-        <th></th>
-        <th>Repository</th>
-        <th>Language</th>
-        <th>Stars</th>
-        <th>Last pushed</th>
-        <th>Created</th>
-        <th>Size</th>
-      </tr>
-    </thead>
-    <tbody id="repo-tbody"></tbody>
-  `;
 
-  const tbody = table.querySelector('#repo-tbody');
+  const thead = document.createElement('thead');
+  const headerRow = document.createElement('tr');
+  for (const col of COLUMNS) {
+    const th = document.createElement('th');
+    if (!col.key) {
+      headerRow.appendChild(th);
+      continue;
+    }
+    const isActive = state.sort.key === col.key;
+    if (isActive) th.classList.add('active');
+    const arrow = isActive ? (state.sort.dir === 'asc' ? ' \u25B2' : ' \u25BC') : '';
+    th.textContent = col.label + arrow;
+    th.addEventListener('click', () => {
+      const newDir = isActive && state.sort.dir === 'desc' ? 'asc' : 'desc';
+      setState({ sort: { key: col.key, dir: newDir } });
+    });
+    headerRow.appendChild(th);
+  }
+  thead.appendChild(headerRow);
+  table.appendChild(thead);
+
+  const tbody = document.createElement('tbody');
+  tbody.id = 'repo-tbody';
+  table.appendChild(tbody);
 
   for (const repo of repos) {
     const isSelected = state.selected.has(repo.full_name);

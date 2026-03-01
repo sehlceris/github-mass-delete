@@ -14,6 +14,14 @@ Then open the URL shown (typically `http://localhost:3000`).
 
 You'll need a GitHub Personal Access Token with `repo` and `delete_repo` scopes. The app provides a direct link to create one. Token can optionally be persisted in localStorage.
 
+## Restoring Accidentally Deleted Repositories
+
+You may be able to restore accidentally deleted repositories within a short time period.
+See:
+
+- https://docs.github.com/en/repositories/creating-and-managing-repositories/restoring-a-deleted-repository
+- https://github.com/settings/deleted_repositories
+
 ## Features
 
 - Paginated fetch of all owned repositories
