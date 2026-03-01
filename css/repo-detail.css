@@ -1,0 +1,113 @@
+.repo-detail-row td {
+  padding: 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.repo-detail {
+  padding: 1rem 1.5rem 1rem 3.5rem;
+  background: rgba(22, 27, 34, 0.6);
+}
+
+.detail-tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1rem;
+}
+
+.detail-tab {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: var(--text-muted);
+  padding: 0.5rem 1rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+  border-radius: 0;
+}
+
+.detail-tab:hover {
+  color: var(--text);
+}
+
+.detail-tab.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.detail-content {
+  max-height: 400px;
+  overflow-y: auto;
+  font-size: 0.85rem;
+}
+
+.readme-content {
+  line-height: 1.7;
+}
+
+.readme-content h1, .readme-content h2, .readme-content h3 {
+  margin: 1rem 0 0.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.3rem;
+}
+
+.readme-content h1 { font-size: 1.4rem; }
+.readme-content h2 { font-size: 1.15rem; }
+.readme-content h3 { font-size: 1rem; }
+
+.readme-content p { margin: 0.5rem 0; }
+
+.readme-content code {
+  background: var(--bg);
+  padding: 0.15rem 0.4rem;
+  border-radius: 3px;
+  font-size: 0.85em;
+}
+
+.readme-content pre {
+  background: var(--bg);
+  padding: 1rem;
+  border-radius: var(--radius);
+  overflow-x: auto;
+  margin: 0.75rem 0;
+}
+
+.readme-content pre code {
+  padding: 0;
+  background: none;
+}
+
+.readme-content a {
+  color: var(--accent);
+}
+
+.readme-content img {
+  max-width: 100%;
+}
+
+.folder-tree {
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-size: 0.8rem;
+}
+
+.tree-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0;
+}
+
+.tree-icon {
+  color: var(--text-muted);
+  width: 16px;
+  text-align: center;
+}
+
+.tree-name {
+  color: var(--text);
+}
+
+.tree-name.dir {
+  color: var(--accent);
+  font-weight: 500;
+}
